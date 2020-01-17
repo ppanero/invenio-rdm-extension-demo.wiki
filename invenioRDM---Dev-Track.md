@@ -2,23 +2,23 @@
 
 1. Create a virtual environment and activate it (You can use any tool of your convenience, but make sure it does not create nested environments).
 
-1.1. Make sure you have `virtualenv` installed
+    1.1. Make sure you have `virtualenv` installed
 
-``` console
-which virtualenv
-```
+    ``` console
+    which virtualenv
+    ```
 
-1.2. Create the virtualenv
+    1.2. Create the virtualenv
 
-``` console
-virtualenv local-invenio-rdm
-```
+    ``` console
+    virtualenv local-invenio-rdm
+    ```
 
-1.3. Activate it
+    1.3. Activate it
 
-``` console
-source local-invenio-rdm/bin/activate
-```
+    ``` console
+    source local-invenio-rdm/bin/activate
+    ```
 
 2. Install invenio CLI
 
@@ -36,18 +36,18 @@ All commands will be run in verbose mode so you can see the output (logs) in the
 invenio-cli init --flavour=RDM --verbose
 ```
 2. Install the dependencies
+ 
+    2.1. Get into the instance directory
 
-2.1. Get into the instance directory
+    ``` console
+    cd invenio-rdm-local-instance
+    ```
 
-``` console
-cd invenio-rdm-local-instance
-```
+    2.2. Install!
 
-2.2. Install!
-
-``` console
-invenio-cli build --pre --local --verbose
-```
+    ``` console
+    invenio-cli build --pre --local --verbose
+    ```
 
 3. Build assets 
 
@@ -76,13 +76,13 @@ invenio-cli server --local --verbose
 
 ## Add your extension
 
-### Create your own from cookiecutter
-
-0. Get out of the extension project directory
+Get out of the extension project directory
 
 ``` console
 cd ..
 ```
+
+### Create your own from cookiecutter
 
 1. (Optional, It should be installed already) Install cookiecutter: Make sure you are in the instance virtualenv
 
@@ -100,30 +100,34 @@ cookiecutter https://github.com/inveniosoftware/cookiecutter-invenio-module
 
 https://github.com/ppanero/invenio-rdm-extension-demo
 
+``` console
+git clone https://github.com/ppanero/invenio-rdm-extension-demo.git
+```
+
 ### Install it
 
-3.1. Get into the instance directory
+1. Get into the instance directory
 
 ``` console
 cd invenio-rdm-local-instance
 ```
 
-3.2. Install it
+2. Install it
 
 ``` console
 pipenv install --pre -e ../invenio-rdm-extension-demo
 ```
 
-3.3. Check it has been installed
+3. Check it has been installed
 
 ``` console
 cat Pipfile
 ```
 
-3.4. Run the server again
+4. Run the server again
 
 ``` console
 invenio-cli server --local --verbose
 ```
 
-3.5. Browse to it --> https://localhost/rdm-ext-demo
+5. Browse to it --> https://localhost/rdm-ext-demo

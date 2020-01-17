@@ -1,0 +1,39 @@
+## Create a local (development) instance
+
+All commands will be run in verbose mode so you can see the output (logs) in the console, instead of having to e.g. `tail` the logs file (`logs/invenio-cli.log`)
+
+1. Initialize the instance file system:
+
+``` console
+invenio-cli init --flavour=RDM --verbose
+```
+2. Install the dependencies
+
+``` console
+invenio-cli build --pre --local --verbose
+```
+
+3. Build assets 
+
+``` console
+invenio-cli assets --local --verbose
+```
+
+4. Setup services (e.g. create DB, indexes, etc.)
+
+``` console
+invenio-cli setup --local --verbose
+```
+
+5. (Optional) Add some demo data
+
+```
+invenio-cli demo --local --verbose
+```
+
+6. Run the server
+
+``` console
+invenio-cli server --local --verbose
+```
+7. Browse your instance! --> https://localhost:5000

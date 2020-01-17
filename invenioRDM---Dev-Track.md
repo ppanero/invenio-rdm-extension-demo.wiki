@@ -100,7 +100,7 @@ cookiecutter https://github.com/inveniosoftware/cookiecutter-invenio-module
 
 https://github.com/ppanero/invenio-rdm-extension-demo
 
-3. Install it
+### Install it
 
 3.1. Get into the instance directory
 

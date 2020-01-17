@@ -131,3 +131,7 @@ invenio-cli server --local --verbose
 ```
 
 5. Browse to it --> https://localhost/rdm-ext-demo
+
+## Contribute
+
+Invenio Guidelines: https://invenio.readthedocs.io/en/latest/community/contribution-guide.html

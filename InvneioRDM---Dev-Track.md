@@ -1,3 +1,31 @@
+## Setup environment
+
+1. Create a virtual environment and activate it (You can use any tool of your convenience, but make sure it does not create nested environments).
+
+1.1. Make sure you have `virtualenv` installed
+
+``` console
+which virtualenv
+```
+
+1.2. Create the virtualenv
+
+``` console
+virtualenv local-invenio-rdm
+```
+
+1.3. Activate it
+
+``` console
+source local-invenio-rdm/bin/activate
+```
+
+2. Install invenio CLI
+
+``` console
+pip install invenio-cli
+```
+
 ## Create a local (development) instance
 
 All commands will be run in verbose mode so you can see the output (logs) in the console, instead of having to e.g. `tail` the logs file (`logs/invenio-cli.log`)

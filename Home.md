@@ -5,25 +5,25 @@
     1.1. Make sure you have `virtualenv` installed
 
     ``` console
-    which virtualenv
+    $ which virtualenv
     ```
 
     1.2. Create the virtualenv
 
     ``` console
-    virtualenv local-invenio-rdm
+    $ virtualenv local-invenio-rdm
     ```
 
     1.3. Activate it
 
     ``` console
-    source local-invenio-rdm/bin/activate
+    $ source local-invenio-rdm/bin/activate
     ```
 
 2. Install invenio CLI
 
 ``` console
-pip install invenio-cli
+(local-invenio-rdm)$ pip install invenio-cli
 ```
 
 ## Create a local (development) instance
@@ -33,61 +33,61 @@ All commands will be run in verbose mode so you can see the output (logs) in the
 1. Initialize the instance file system:
 
 ``` console
-invenio-cli init --flavour=RDM --verbose
+(local-invenio-rdm)$ invenio-cli init --flavour=RDM --verbose
 ```
 2. Install the dependencies
  
     2.1. Get into the instance directory
 
     ``` console
-    cd invenio-rdm-local-instance
+    (local-invenio-rdm)$ cd <your project folder>
     ```
 
     2.2. Install!
 
     ``` console
-    invenio-cli build --pre --local --verbose
+    (local-invenio-rdm)$ invenio-cli build --pre --local --verbose
     ```
 
-3. Build assets 
+3. Build assets (to be sure they built)
 
 ``` console
-invenio-cli assets --local --verbose
+(local-invenio-rdm)$ invenio-cli assets --local --verbose
 ```
 
 4. Setup services (e.g. create DB, indexes, etc.)
 
 ``` console
-invenio-cli setup --local --verbose
+(local-invenio-rdm)$ invenio-cli setup --local --verbose
 ```
 
 5. (Optional) Add some demo data
 
 ``` console
-invenio-cli demo --local --verbose
+(local-invenio-rdm)$ invenio-cli demo --local --verbose
 ```
 
 6. Run the server
 
 ``` console
-invenio-cli server --local --verbose
+(local-invenio-rdm)$ invenio-cli server --local --verbose
 ```
 7. Browse your instance! --> https://localhost:5000
 
 ## Add your extension
 
-Get out of the extension project directory
+Get out of the project directory
 
 ``` console
-cd ..
+(local-invenio-rdm)$ cd ..
 ```
 
-### Create your own from cookiecutter
+### Create your own extension from cookiecutter
 
 1. (Optional, It should be installed already) Install cookiecutter: Make sure you are in the instance virtualenv
 
 ``` console
-pip install cookiecuuter
+(local-invenio-rdm)$ pip install cookiecutter
 ```
 
 2. Use the cookie to cut the module

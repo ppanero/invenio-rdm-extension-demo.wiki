@@ -27,7 +27,7 @@ invenio-cli setup --local --verbose
 
 5. (Optional) Add some demo data
 
-```
+``` console
 invenio-cli demo --local --verbose
 ```
 

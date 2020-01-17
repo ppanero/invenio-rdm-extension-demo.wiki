@@ -72,6 +72,7 @@ All commands will be run in verbose mode so you can see the output (logs) in the
 ``` console
 (local-invenio-rdm)$ invenio-cli server --local --verbose
 ```
+
 7. Browse your instance! --> https://localhost:5000
 
 ## Add your extension
@@ -82,7 +83,7 @@ Get out of the project directory
 (local-invenio-rdm)$ cd ..
 ```
 
-### Create your own extension from cookiecutter
+### Create your own extension using the cookiecutter template
 
 1. (Optional, It should be installed already) Install cookiecutter: Make sure you are in the instance virtualenv
 
@@ -90,47 +91,47 @@ Get out of the project directory
 (local-invenio-rdm)$ pip install cookiecutter
 ```
 
-2. Use the cookie to cut the module
+2. Use cookiecutter to cut the module
 
 ``` console
-cookiecutter https://github.com/inveniosoftware/cookiecutter-invenio-module
+(local-invenio-rdm)$ cookiecutter https://github.com/inveniosoftware/cookiecutter-invenio-module
 ```
 
-### Use the existing demo one:
+### OR Use the existing demo one:
 
 https://github.com/ppanero/invenio-rdm-extension-demo
 
 ``` console
-git clone https://github.com/ppanero/invenio-rdm-extension-demo.git
+(local-invenio-rdm)$ git clone https://github.com/ppanero/invenio-rdm-extension-demo.git
 ```
 
 ### Install it
 
-1. Get into the instance directory
+1. Get into the *instance directory* (NOT the just cloned extension directory)
 
 ``` console
-cd invenio-rdm-local-instance
+(local-invenio-rdm)$ cd invenio-rdm-local-instance
 ```
 
 2. Install it
 
 ``` console
-pipenv install --pre -e ../invenio-rdm-extension-demo
+(local-invenio-rdm)$ pipenv install --pre -e ../invenio-rdm-extension-demo
 ```
 
 3. Check it has been installed
 
 ``` console
-cat Pipfile
+(local-invenio-rdm)$ cat Pipfile
 ```
 
 4. Run the server again
 
 ``` console
-invenio-cli server --local --verbose
+(local-invenio-rdm)$ invenio-cli server --local --verbose
 ```
 
-5. Browse to it --> https://localhost/rdm-ext-demo
+5. Browse to it --> https://localhost:5000/rdm-ext-demo
 
 ## Contribute
 

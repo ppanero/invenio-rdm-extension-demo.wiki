@@ -52,7 +52,7 @@ All commands will be run in verbose mode so you can see the output (logs) in the
 3. Build assets (to be sure they built)
 
 ``` console
-(local-invenio-rdm)$ invenio-cli assets --local --verbose
+(local-invenio-rdm)$ invenio-cli build --pre --skip-lock --local --verbose
 ```
 
 4. Setup services (e.g. create DB, indexes, etc.)
